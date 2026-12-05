@@ -1,0 +1,13 @@
+# Claude Code
+.claude/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# ツールで作ったファイル (同梱するのは prebuilt/ の中だけ)
+/font.tmp
+/FONT.BMP
